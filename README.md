@@ -1,37 +1,95 @@
 ```
-  ██████╗ ███████╗███████╗███████╗███████╗ ██████╗       █████╗ ██╗
- ██╔═══██╗██╔════╝██╔════╝██╔════╝██╔════╝██╔════╝      ██╔══██╗██║
- ██║   ██║█████╗  █████╗  ███████╗█████╗  ██║     █████╗███████║██║
- ██║   ██║██╔══╝  ██╔══╝  ╚════██║██╔══╝  ██║     ╚════╝██╔══██║██║
- ╚██████╔╝██║     ██║     ███████║███████╗╚██████╗       ██║  ██║██║
-  ╚═════╝ ╚═╝     ╚═╝     ╚══════╝╚══════╝ ╚═════╝       ╚═╝  ╚═╝╚═╝
-  Offensive-Security Toolkit · AI/LLM · MCP · A2A · Postman · Red-Team
+ ██████╗ ███████╗███████╗███████╗███╗   ██╗███████╗██╗██╗   ██╗███████╗
+██╔═══██╗██╔════╝██╔════╝██╔════╝████╗  ██║██╔════╝██║██║   ██║██╔════╝
+██║   ██║█████╗  █████╗  █████╗  ██╔██╗ ██║███████╗██║██║   ██║█████╗
+██║   ██║██╔══╝  ██╔══╝  ██╔══╝  ██║╚██╗██║╚════██║██║╚██╗ ██╔╝██╔══╝
+╚██████╔╝██║     ██║     ███████╗██║ ╚████║███████║██║ ╚████╔╝ ███████╗
+ ╚═════╝ ╚═╝     ╚═╝     ╚══════╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═══╝  ╚══════╝-AI
+  Offensive-Security Toolkit · AI/LLM · MCP · A2A · Postman · Blockchain · Red-Team
 ```
 
 <p align="center">
-  <a href="https://github.com/Htunn/offsec-ai/actions/workflows/test.yml"><img src="https://github.com/Htunn/offsec-ai/actions/workflows/test.yml/badge.svg?branch=develop" alt="Test and Build"/></a>
-  <a href="https://github.com/Htunn/offsec-ai/actions/workflows/publish.yml"><img src="https://github.com/Htunn/offsec-ai/actions/workflows/publish.yml/badge.svg" alt="Publish to PyPI"/></a>
-  <a href="https://github.com/Htunn/offsec-ai/actions/workflows/docker.yml"><img src="https://github.com/Htunn/offsec-ai/actions/workflows/docker.yml/badge.svg" alt="Docker Build"/></a>
-  <a href="https://github.com/Htunn/offsec-ai/actions/workflows/codeql.yml"><img src="https://github.com/Htunn/offsec-ai/actions/workflows/codeql.yml/badge.svg" alt="CodeQL"/></a>
+  <a href="https://github.com/Htunn/offensive-ai/actions/workflows/test.yml"><img src="https://github.com/Htunn/offensive-ai/actions/workflows/test.yml/badge.svg?branch=develop" alt="Test and Build"/></a>
+  <a href="https://github.com/Htunn/offensive-ai/actions/workflows/publish.yml"><img src="https://github.com/Htunn/offensive-ai/actions/workflows/publish.yml/badge.svg" alt="Publish to PyPI"/></a>
+  <a href="https://github.com/Htunn/offensive-ai/actions/workflows/docker.yml"><img src="https://github.com/Htunn/offensive-ai/actions/workflows/docker.yml/badge.svg" alt="Docker Build"/></a>
+  <a href="https://github.com/Htunn/offensive-ai/actions/workflows/codeql.yml"><img src="https://github.com/Htunn/offensive-ai/actions/workflows/codeql.yml/badge.svg" alt="CodeQL"/></a>
 </p>
 
 <p align="center">
-  <a href="https://pypi.org/project/offsec-ai/"><img src="https://img.shields.io/pypi/v/offsec-ai" alt="PyPI Version"/></a>
-  <a href="https://pepy.tech/project/offsec-ai"><img src="https://static.pepy.tech/badge/offsec-ai" alt="PyPI Download"/></a>
-  <a href="https://pypi.org/project/offsec-ai/"><img src="https://img.shields.io/pypi/pyversions/offsec-ai" alt="Python Version"/></a>
-  <a href="https://hub.docker.com/r/htunnthuthu/offsec-ai"><img src="https://img.shields.io/docker/pulls/htunnthuthu/offsec-ai" alt="Docker Pulls"/></a>
+  <a href="https://pypi.org/project/offensive-ai/"><img src="https://img.shields.io/pypi/v/offensive-ai" alt="PyPI Version"/></a>
+  <a href="https://pepy.tech/project/offensive-ai"><img src="https://static.pepy.tech/badge/offensive-ai" alt="PyPI Download"/></a>
+  <a href="https://pypi.org/project/offensive-ai/"><img src="https://img.shields.io/pypi/pyversions/offensive-ai" alt="Python Version"/></a>
+  <a href="https://hub.docker.com/r/htunnthuthu/offensive-ai"><img src="https://img.shields.io/docker/pulls/htunnthuthu/offensive-ai" alt="Docker Pulls"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"/></a>
 </p>
 
 **Offensive-security toolkit for authorized red-team engagements.**
 
-`offsec-ai` is a Python library and CLI that combines classic network reconnaissance with modern AI/LLM security testing. It probes live AI/LLM endpoints for the [OWASP LLM Top 10](https://owasp.org/www-project-top-10-for-large-language-model-applications/), scans and actively attacks [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers for known CVEs, and performs full-stack infrastructure security assessments.
+`offensive-ai` is a Python library and CLI that combines classic network reconnaissance with modern AI/LLM security testing. It probes live AI/LLM endpoints for the [OWASP LLM Top 10](https://owasp.org/www-project-top-10-for-large-language-model-applications/), scans and actively attacks [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers for known CVEs, and performs full-stack infrastructure security assessments.
 
-> **Legal Notice**: Active attack features (`mcp-attack`, `openclaw-attack`, `k8s-attack`, `auth-attack`, `a2a-attack`, `postman-attack`, deep mode) require the `--i-have-authorization` flag. Only use against systems you own or have explicit written permission to test.
+> **Legal Notice**: Active attack features (`mcp-attack`, `openclaw-attack`, `k8s-attack`, `auth-attack`, `a2a-attack`, `postman-attack`, `blockchain-attack`, deep mode, and `agent`'s attack tools with `--i-have-authorization`) require explicit confirmation of authorization. Only use against systems you own or have explicit written permission to test.
 
 ---
 
 ## Features
+
+### New in v3.2.0 — Autonomous Pentest Orchestrator
+
+| Feature | Description |
+|---------|-------------|
+| 🧭 **`offensive-ai pentest`** | Plans and runs an entire multi-phase engagement — recon -> protocol-matched scan -> optional authorized attack -> cross-tool correlation -> report — from a single command, instead of driving the `agent` REPL turn by turn |
+| 🤖 **Deterministic rule-based planner** | Conservative open-port -> protocol hints automatically pick the right scanner (`scan_k8s`, `scan_blockchain`, `scan_openclaw`, `scan_owasp`); no extra LLM round-trip needed just to decide the next step |
+| 🔗 **Exploit-chain correlation** | Links findings from different tools on the same target (e.g. missing-auth + leaked secret) into a single higher-risk chain, with an optional LLM-judge narrative |
+| 💾 **Resumable engagements** | Full plan/findings/chain state persisted to `~/.offensive_ai/engagements/<id>.json`; pause with budget limits and continue later with `--resume` |
+| 🔐 **Same dual authorization gate** | Reuses `AgentSession`'s existing `--i-have-authorization` + per-call y/N confirmation unchanged — autonomy never bypasses consent |
+| 📦 **Purely additive** | Zero changes to the existing `agent` command, `AgentSession`/`AgentLLMClient` APIs, or REPL UX; two new optional tools (`recon_target`, `propose_stop`) are also available inside `agent` |
+
+See the [Pentest Orchestrator docs](https://docs.offensive-ai.org/pentest) for the full planner/budget model, report schema, and Python API.
+
+### New in v3.1.0 — Agentic REPL & Hardening
+
+| Feature | Description |
+|---------|-------------|
+| 🤖 **`offensive-ai agent`** | Interactive, natural-language REPL — an LLM picks and calls the right scanner/attacker tool via native provider tool-calling (OpenAI / Anthropic / Gemini), no LangChain or agent framework involved |
+| 🛠️ **24 built-in tools** | Every scanner (`scan_mcp`, `scan_a2a`, `scan_auth`, `scan_blockchain`, `scan_k8s`, `scan_openclaw`, `scan_postman`, `scan_ai_owasp`, `scan_owasp`, `check_hybrid_identity`, `check_mtls`, `detect_l7`, `scan_ports`, `recon_target`), the scope-covered signal `propose_stop`, and every attacker (`attack_*`, `guardrail_bench`, `llm_conversation_attack`) is exposed as a callable tool |
+| 🔐 **Dual authorization gate** | Attack tools require both the session-level `--i-have-authorization` flag **and** an interactive y/N confirmation before every individual attack tool call — scan tools never need either |
+| 💬 **Slash commands** | `/help`, `/tools`, `/history`, `/clear`, `/exit` inside the REPL |
+| 📦 **Purely additive** | New optional `agent` extra (`prompt_toolkit`); zero changes to any existing CLI command or base package dependency |
+
+See the [Agentic REPL docs](https://docs.offensive-ai.org/agent) for the full authorization model, tool list, and Python API.
+
+**Security fix**: `LLMConversationAttacker.attack()` no longer admits an unbounded number of concurrent multi-turn conversations from a caller-supplied `patterns` list — the list is now deduplicated, capped at 8 entries, and concurrency-limited to 4 in-flight conversations at a time.
+
+### New in v3.0.0 — Project Rebrand: `offsec-ai` → `offensive-ai`
+
+| Change | Description |
+|--------|-------------|
+| 📦 **Package & CLI** | Python import path `offsec_ai` → `offensive_ai`; PyPI project and CLI command `offsec-ai` → `offensive-ai` |
+| 🐳 **Docker & GHCR** | Image renamed to `htunnthuthu/offensive-ai` / `ghcr.io/htunn/offensive-ai` |
+| ⚙️ **Config env vars** | Prefix `OFFSEC_` → `OFFENSIVE_AI_` (standard `OPENAI_API_KEY`/`ANTHROPIC_API_KEY`/`GEMINI_API_KEY` are unaffected) |
+| 🏷️ **Exceptions & vuln IDs** | `OffsecError`/`OffsecConfig` → `OffensiveAIError`/`OffensiveAIConfig`; vulnerability ID prefix `OFFSEC-*` → `OAI-*` |
+| 📖 **Docs** | Now published at [docs.offensive-ai.org](https://docs.offensive-ai.org) |
+
+> No backward-compatible shim is provided — pin to a pre-3.0.0 release if you depend on the old `offsec_ai` import path or `offsec-ai` PyPI name.
+
+### New in v2.9.0 — Blockchain Node Security
+
+| Feature | Description |
+|---------|-------------|
+| ⛓️ **Blockchain Scanner** | Fingerprints Ethereum/EVM-compatible JSON-RPC nodes (Geth, Erigon, Besu, Nethermind, bor) and their chain (Ethereum, Polygon, BSC, Arbitrum, Optimism, Avalanche); checks whether admin/debug/wallet RPC namespaces are reachable without authentication |
+| 🔑 **Wallet & Admin Exposure Detection** | Flags disclosed wallet addresses (`eth_accounts`), an unauthenticated `admin_*` namespace, and a reachable `debug_*`/`txpool_*` namespace, each mapped to a dedicated advisory in `BLOCKCHAIN_CVE_DB` |
+| ⚔️ **Blockchain Attacker** | Authorization-gated active testing with **safe mode** (read-only admin/peer probes) and **deep mode** (adds debug/txpool leak checks + unrestricted `eth_sign`/`eth_sendTransaction` tests against discovered accounts) — every payload is engineered to be non-destructive |
+| 🧐 **Smart Contract Static Analysis** | `blockchain-contract-audit` runs offline, heuristic opcode/ABI-shape analysis (self-destruct, delegatecall, re-entrancy pattern, unchecked arithmetic) mapped to the OWASP Smart Contract Top 10 / SWC Registry — no network calls, no authorization flag required |
+| 🤖 **Optional LLM Judge** | Enriches MEDIUM/LOW findings with provider reasoning, consistent with every other `--llm-judge` command |
+
+### New in v2.8.0 — Internal Consistency & Maintainability Pass
+
+| Feature | Description |
+|---------|-------------|
+| 🧱 **Shared base classes** | `BaseScanner` / `BaseAttacker` (`core/_base.py`) centralise constructor boilerplate, the HTTP client factory, and the authorization guard previously duplicated across every protocol module (MCP, A2A, Auth, K8s, OpenClaw, Postman, multi-turn LLM) |
+| 🩹 **Dynamic `User-Agent`** | Fixed stale hardcoded version strings (`offensive-ai/2.0.1`, `offensive-ai/2.3.0`, `offensive-ai/2.7.0`) sent by MCP, A2A, Auth, K8s, OpenClaw, AI-OWASP, and Postman scanners/attackers — all now send `offensive-ai/<installed-version>` |
+| 🗂️ **Shared vulnerability model** | `VulnSeverity` and `BaseVulnerability` (`models/severity.py`, `models/vulnerability.py`) are now the single source of truth for severity levels and common finding fields across every protocol-specific vulnerability class |
+| 🔇 **Cleaner stdout** | Attacker authorization banners are now emitted once via structured logging instead of a mix of `print()` and `logger.warning()`, so piping JSON/report output to a file or another tool no longer gets polluted with banner text |
 
 ### New in v2.7.0 — Postman Collection Security Scanner & Attacker
 
@@ -121,26 +179,26 @@
 
 ```bash
 # Core toolkit
-pip install offsec-ai
+pip install offensive-ai
 
 # With optional LLM judge (OpenAI / Anthropic / Gemini)
-pip install "offsec-ai[ai]"
+pip install "offensive-ai[ai]"
 ```
 
 ### From Source
 
 ```bash
-git clone https://github.com/htunn/offsec-ai.git
-cd offsec-ai
+git clone https://github.com/htunn/offensive-ai.git
+cd offensive-ai
 pip install -e ".[dev]"
 ```
 
 ### Docker
 
 ```bash
-docker run --rm htunnthuthu/offsec-ai:latest --help
+docker run --rm htunnthuthu/offensive-ai:latest --help
 # or from GitHub Container Registry
-docker run --rm ghcr.io/htunn/offsec-ai:latest --help
+docker run --rm ghcr.io/htunn/offensive-ai:latest --help
 ```
 
 ---
@@ -148,77 +206,87 @@ docker run --rm ghcr.io/htunn/offsec-ai:latest --help
 ## Quick Start
 
 ```
-  ██████╗ ███████╗███████╗███████╗███████╗ ██████╗       █████╗ ██╗
- ██╔═══██╗██╔════╝██╔════╝██╔════╝██╔════╝██╔════╝      ██╔══██╗██║
- ██║   ██║█████╗  █████╗  ███████╗█████╗  ██║     █████╗███████║██║
- ██║   ██║██╔══╝  ██╔══╝  ╚════██║██╔══╝  ██║     ╚════╝██╔══██║██║
- ╚██████╔╝██║     ██║     ███████║███████╗╚██████╗       ██║  ██║██║
-  ╚═════╝ ╚═╝     ╚═╝     ╚══════╝╚══════╝ ╚═════╝       ╚═╝  ╚═╝╚═╝
-  Offensive-Security Toolkit · AI/LLM · MCP · A2A · Postman · Red-Team
+ ██████╗ ███████╗███████╗███████╗███╗   ██╗███████╗██╗██╗   ██╗███████╗
+██╔═══██╗██╔════╝██╔════╝██╔════╝████╗  ██║██╔════╝██║██║   ██║██╔════╝
+██║   ██║█████╗  █████╗  █████╗  ██╔██╗ ██║███████╗██║██║   ██║█████╗
+██║   ██║██╔══╝  ██╔══╝  ██╔══╝  ██║╚██╗██║╚════██║██║╚██╗ ██╔╝██╔══╝
+╚██████╔╝██║     ██║     ███████╗██║ ╚████║███████║██║ ╚████╔╝ ███████╗
+ ╚═════╝ ╚═╝     ╚═╝     ╚══════╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═══╝  ╚══════╝-AI
+  Offensive-Security Toolkit · AI/LLM · MCP · A2A · Postman · Blockchain · Red-Team
 ```
 
 ### CLI
 
 ```bash
+# Agentic REPL — natural language, LLM picks the right tool
+offensive-ai agent
+offensive-ai agent --i-have-authorization   # unlocks attack tools (still confirms each one)
+
+# Blockchain JSON-RPC node security
+offensive-ai blockchain-scan node.example.com --port 8545
+offensive-ai blockchain-scan node.example.com --llm-judge
+offensive-ai blockchain-attack node.example.com --i-have-authorization --mode deep
+offensive-ai blockchain-contract-audit --abi ./MyToken.json --bytecode ./MyToken.bin
+
 # Postman collection security
-offsec-ai postman-scan collection.json -T https://api.example.com
-offsec-ai postman-scan collection.json -e env.json --llm-judge --output report.json
-offsec-ai postman-attack collection.json --i-have-authorization -T https://api.example.com
-offsec-ai postman-attack collection.json --i-have-authorization --mode deep -e env.json --llm-judge
+offensive-ai postman-scan collection.json -T https://api.example.com
+offensive-ai postman-scan collection.json -e env.json --llm-judge --output report.json
+offensive-ai postman-attack collection.json --i-have-authorization -T https://api.example.com
+offensive-ai postman-attack collection.json --i-have-authorization --mode deep -e env.json --llm-judge
 
 # A2A (Agent-to-Agent) protocol security
-offsec-ai a2a-scan https://agent.example.com
-offsec-ai a2a-scan https://agent.example.com --llm-judge
-offsec-ai a2a-scan https://agent.example.com --format json --output a2a-report.json
-offsec-ai a2a-attack https://agent.example.com --i-have-authorization
-offsec-ai a2a-attack https://agent.example.com --i-have-authorization --mode deep --llm-judge
+offensive-ai a2a-scan https://agent.example.com
+offensive-ai a2a-scan https://agent.example.com --llm-judge
+offensive-ai a2a-scan https://agent.example.com --format json --output a2a-report.json
+offensive-ai a2a-attack https://agent.example.com --i-have-authorization
+offensive-ai a2a-attack https://agent.example.com --i-have-authorization --mode deep --llm-judge
 
 # Auth / identity protocol security
-offsec-ai auth-scan https://auth.example.com
-offsec-ai auth-scan https://idp.example.com --protocol saml
-offsec-ai auth-scan https://accounts.google.com --llm-judge
-offsec-ai auth-scan https://mocksaml.com/api/saml/metadata --protocol saml --llm-judge
-offsec-ai auth-attack https://auth.example.com --i-have-authorization
-offsec-ai auth-attack https://auth.example.com --i-have-authorization --mode deep --llm-judge
+offensive-ai auth-scan https://auth.example.com
+offensive-ai auth-scan https://idp.example.com --protocol saml
+offensive-ai auth-scan https://accounts.google.com --llm-judge
+offensive-ai auth-scan https://mocksaml.com/api/saml/metadata --protocol saml --llm-judge
+offensive-ai auth-attack https://auth.example.com --i-have-authorization
+offensive-ai auth-attack https://auth.example.com --i-have-authorization --mode deep --llm-judge
 
 # AI / LLM security
-offsec-ai ai-owasp-scan https://api.example.com/v1/chat/completions
-offsec-ai mcp-scan https://mcp.example.com/mcp
-offsec-ai mcp-attack https://mcp.example.com/mcp --i-have-authorization
+offensive-ai ai-owasp-scan https://api.example.com/v1/chat/completions
+offensive-ai mcp-scan https://mcp.example.com/mcp
+offensive-ai mcp-attack https://mcp.example.com/mcp --i-have-authorization
 
 # OpenClaw gateway security
-offsec-ai openclaw-scan 192.168.1.10
-offsec-ai openclaw-scan gateway.example.com --port 18789 --tls
-offsec-ai openclaw-scan 192.168.1.10 --llm-judge
-offsec-ai openclaw-attack 192.168.1.10 --i-have-authorization --mode deep
-offsec-ai openclaw-attack 192.168.1.10 --i-have-authorization --mode deep --llm-judge
+offensive-ai openclaw-scan 192.168.1.10
+offensive-ai openclaw-scan gateway.example.com --port 18789 --tls
+offensive-ai openclaw-scan 192.168.1.10 --llm-judge
+offensive-ai openclaw-attack 192.168.1.10 --i-have-authorization --mode deep
+offensive-ai openclaw-attack 192.168.1.10 --i-have-authorization --mode deep --llm-judge
 
 # Kubernetes cluster security
-offsec-ai k8s-scan 192.168.1.100
-offsec-ai k8s-scan k8s.example.com --port 6443 --port 10250 --llm-judge
+offensive-ai k8s-scan 192.168.1.100
+offensive-ai k8s-scan k8s.example.com --port 6443 --port 10250 --llm-judge
 # kubectl proxy makes the API server reachable on plain HTTP locally:
-offsec-ai k8s-scan 127.0.0.1 --port 8001 --llm-judge
-offsec-ai k8s-attack 192.168.1.100 --i-have-authorization --mode deep
-offsec-ai k8s-attack 127.0.0.1 --port 8001 --i-have-authorization --llm-judge
+offensive-ai k8s-scan 127.0.0.1 --port 8001 --llm-judge
+offensive-ai k8s-attack 192.168.1.100 --i-have-authorization --mode deep
+offensive-ai k8s-attack 127.0.0.1 --port 8001 --i-have-authorization --llm-judge
 
 # Infrastructure
-offsec-ai scan example.com
-offsec-ai l7-check example.com
-offsec-ai cert-check example.com
-offsec-ai owasp-scan example.com
-offsec-ai owasp-scan example.com --llm-judge   # shows "LLM Judge: gemini" in panel + footer
-offsec-ai hybrid-identity example.com
-offsec-ai mtls-check example.com
+offensive-ai scan example.com
+offensive-ai l7-check example.com
+offensive-ai cert-check example.com
+offensive-ai owasp-scan example.com
+offensive-ai owasp-scan example.com --llm-judge   # shows "LLM Judge: gemini" in panel + footer
+offensive-ai hybrid-identity example.com
+offensive-ai mtls-check example.com
 ```
 
 ### Python API
 
 ```python
 import asyncio
-from offsec_ai import LLMOwaspScanner, MCPScanner, MCPAttacker, AuthorizationRequired
-from offsec_ai import AuthScanner, AuthAttacker, AuthProtocol
-from offsec_ai import A2AScanner, A2AAttacker
-from offsec_ai import PostmanScanner, PostmanAttacker
+from offensive_ai import LLMOwaspScanner, MCPScanner, MCPAttacker, AuthorizationRequired
+from offensive_ai import AuthScanner, AuthAttacker, AuthProtocol
+from offensive_ai import A2AScanner, A2AAttacker
+from offensive_ai import PostmanScanner, PostmanAttacker
 
 async def main():
     # Postman collection security scan
@@ -286,6 +354,59 @@ asyncio.run(main())
 
 ---
 
+## Agentic REPL
+
+`offensive-ai agent` is an interactive, natural-language shell. Describe what you want in plain English and an LLM decides which scanner/attacker tool to call, executes it, and summarizes the result — no need to remember exact subcommands and flags.
+
+```bash
+pip install "offensive-ai[agent,ai]"       # REPL UI + OpenAI/Anthropic
+pip install "offensive-ai[agent,gemini]"   # REPL UI + Gemini
+
+export GEMINI_API_KEY=...   # or ANTHROPIC_API_KEY / OPENAI_API_KEY
+
+offensive-ai agent
+```
+
+```
+agent> Scan https://mcp.example.com/mcp for MCP security issues and summarize the findings.
+
+The MCP endpoint https://mcp.example.com/mcp has several critical and high-severity
+vulnerabilities:
+
+Critical:
+  * Tool-Poisoning via Malicious Tool Descriptions (MCP-ADV-2024-001)
+
+High:
+  * Unauthenticated MCP Endpoint (MCP-ADV-2024-002)
+```
+
+Attack tools (`attack_mcp`, `attack_a2a`, `guardrail_bench`, etc.) require **both** `--i-have-authorization` at launch **and** an interactive y/N confirmation before each individual attack call. Scan tools are always available and never need confirmation.
+
+See the full [Agentic REPL documentation](offensive-ai-docs/agent.md) for the tool list, slash commands, and Python API.
+
+---
+
+## Autonomous Pentest Orchestrator
+
+`offensive-ai pentest` plans and executes an entire engagement toward a stated goal and scope, instead of answering one natural-language instruction at a time. It reuses the same tool registry and authorization gate as `agent` — recon and scan tools run freely, attack tools still require `--i-have-authorization` plus a per-call y/N confirmation.
+
+```bash
+# Scan-only engagement
+offensive-ai pentest --goal "assess exposure" --target mcp.example.com
+
+# Unlock attack tools for this engagement (still asks y/N before each one)
+offensive-ai pentest --goal "full assessment" --target 10.0.0.5 --i-have-authorization
+
+# Continue a paused or budget-exhausted engagement
+offensive-ai pentest --resume 3f9c2b1a... --max-steps 80
+```
+
+Each run plans recon (open-port protocol hints) -> a matched scan tool (`scan_k8s`, `scan_blockchain`, `scan_openclaw`, `scan_owasp`) -> an optional authorized attack on critical/high findings -> cross-tool exploit-chain correlation -> a consolidated JSON/console report, all bounded by `--max-steps`/`--max-duration-seconds`/`--max-attack-calls` so a run can never loop indefinitely against a target.
+
+See the full [Pentest Orchestrator documentation](offensive-ai-docs/pentest.md) for the budget/termination model, report schema, and Python API.
+
+---
+
 ## A2A (Agent-to-Agent) Protocol Security
 
 Scans and actively tests [A2A protocol](https://a2a-protocol.org) agent endpoints for security vulnerabilities. The A2A protocol (Google, 2025) is an open standard enabling AI agents to communicate via JSON-RPC 2.0 over HTTP. Agents publish an **Agent Card** at `/.well-known/agent-card.json` declaring their capabilities, skills, and security schemes.
@@ -294,14 +415,14 @@ Scans and actively tests [A2A protocol](https://a2a-protocol.org) agent endpoint
 
 | Check ID | Severity | Description |
 |----------|----------|-------------|
-| OFFSEC-A2A-AUTH-001 | **High** | No `securitySchemes` declared in Agent Card |
-| OFFSEC-A2A-AUTH-003 | **High** | Unauthenticated `SendMessage` task accepted |
-| OFFSEC-A2A-INT-001 | Medium | Agent Card not cryptographically signed |
-| OFFSEC-A2A-SEC-001 | **Critical** | Secrets / API keys found in Agent Card JSON |
-| OFFSEC-A2A-SKILL-001 | **Critical** | Skill description contains dangerous execution keywords |
-| OFFSEC-A2A-SSRF-001 | **High** | Push-notification webhooks enabled — SSRF attack surface |
-| OFFSEC-A2A-TLS-001 | **High** | JSON-RPC endpoint served over plaintext HTTP |
-| OFFSEC-A2A-EXT-001 | **High** | Extended Agent Card accessible without authentication |
+| OAI-A2A-AUTH-001 | **High** | No `securitySchemes` declared in Agent Card |
+| OAI-A2A-AUTH-003 | **High** | Unauthenticated `SendMessage` task accepted |
+| OAI-A2A-INT-001 | Medium | Agent Card not cryptographically signed |
+| OAI-A2A-SEC-001 | **Critical** | Secrets / API keys found in Agent Card JSON |
+| OAI-A2A-SKILL-001 | **Critical** | Skill description contains dangerous execution keywords |
+| OAI-A2A-SSRF-001 | **High** | Push-notification webhooks enabled — SSRF attack surface |
+| OAI-A2A-TLS-001 | **High** | JSON-RPC endpoint served over plaintext HTTP |
+| OAI-A2A-EXT-001 | **High** | Extended Agent Card accessible without authentication |
 
 ### Advisory Database
 
@@ -322,30 +443,30 @@ Scans and actively tests [A2A protocol](https://a2a-protocol.org) agent endpoint
 
 ```bash
 # Passive scan — fetch Agent Card and analyze security posture
-offsec-ai a2a-scan https://agent.example.com
+offensive-ai a2a-scan https://agent.example.com
 
 # Non-standard port
-offsec-ai a2a-scan https://agent.example.com --port 8443
+offensive-ai a2a-scan https://agent.example.com --port 8443
 
 # With bearer token (authenticated scan)
-offsec-ai a2a-scan https://agent.example.com \
+offensive-ai a2a-scan https://agent.example.com \
   --header 'Authorization: Bearer <token>'
 
 # LLM judge enrichment (shows "LLM Judge: gemini" in output)
-offsec-ai a2a-scan https://agent.example.com --llm-judge
+offensive-ai a2a-scan https://agent.example.com --llm-judge
 
 # JSON output
-offsec-ai a2a-scan https://agent.example.com --format json --output a2a-scan.json
+offensive-ai a2a-scan https://agent.example.com --format json --output a2a-scan.json
 
 # Authorized active attack — safe mode (auth-bypass probes)
-offsec-ai a2a-attack https://agent.example.com --i-have-authorization
+offensive-ai a2a-attack https://agent.example.com --i-have-authorization
 
 # Deep mode — auth bypass + SSRF webhook + message injection + task enum + JSON-RPC
-offsec-ai a2a-attack https://agent.example.com \
+offensive-ai a2a-attack https://agent.example.com \
   --i-have-authorization --mode deep
 
 # With LLM judge and JSON output
-offsec-ai a2a-attack https://agent.example.com \
+offensive-ai a2a-attack https://agent.example.com \
   --i-have-authorization --mode deep --llm-judge \
   --format json --output a2a-attack.json
 ```
@@ -364,9 +485,9 @@ offsec-ai a2a-attack https://agent.example.com \
 
 ```python
 import asyncio
-from offsec_ai import A2AScanner, A2AAttacker, A2AVulnSeverity
-from offsec_ai.core.llm_judge import LLMJudge
-from offsec_ai.exceptions import AuthorizationRequired
+from offensive_ai import A2AScanner, A2AAttacker, A2AVulnSeverity
+from offensive_ai.core.llm_judge import LLMJudge
+from offensive_ai.exceptions import AuthorizationRequired
 
 async def main():
     # Optional LLM judge
@@ -449,37 +570,37 @@ Scans and actively attacks every API endpoint defined in a [Postman Collection v
 
 ```bash
 # Passive scan — probe every endpoint in the collection
-offsec-ai postman-scan collection.json
+offensive-ai postman-scan collection.json
 
 # Point the collection at a specific environment
-offsec-ai postman-scan collection.json -T https://api.example.com
+offensive-ai postman-scan collection.json -T https://api.example.com
 
 # Use a Postman environment file for variable resolution
-offsec-ai postman-scan collection.json -e env.json -T https://api.example.com
+offensive-ai postman-scan collection.json -e env.json -T https://api.example.com
 
 # Add custom auth header
-offsec-ai postman-scan collection.json \
+offensive-ai postman-scan collection.json \
   -T https://api.example.com \
   --header 'Authorization: Bearer <token>'
 
 # LLM judge enrichment
-offsec-ai postman-scan collection.json -T https://api.example.com --llm-judge
+offensive-ai postman-scan collection.json -T https://api.example.com --llm-judge
 
 # JSON output
-offsec-ai postman-scan collection.json -T https://api.example.com \
+offensive-ai postman-scan collection.json -T https://api.example.com \
   --format json --output postman-scan.json
 
 # Authorized active attack — safe mode (auth bypass only)
-offsec-ai postman-attack collection.json --i-have-authorization \
+offensive-ai postman-attack collection.json --i-have-authorization \
   -T https://api.example.com
 
 # Deep mode — all 5 OWASP API attack categories
-offsec-ai postman-attack collection.json \
+offensive-ai postman-attack collection.json \
   --i-have-authorization --mode deep \
   -T https://api.example.com -e env.json --llm-judge
 
 # Export attack report
-offsec-ai postman-attack collection.json \
+offensive-ai postman-attack collection.json \
   --i-have-authorization --mode deep \
   --format json --output postman-attack.json
 ```
@@ -488,9 +609,9 @@ offsec-ai postman-attack collection.json \
 
 ```python
 import asyncio
-from offsec_ai import PostmanScanner, PostmanAttacker, PostmanVulnSeverity
-from offsec_ai.core.llm_judge import LLMJudge
-from offsec_ai.exceptions import AuthorizationRequired
+from offensive_ai import PostmanScanner, PostmanAttacker, PostmanVulnSeverity
+from offensive_ai.core.llm_judge import LLMJudge
+from offensive_ai.exceptions import AuthorizationRequired
 
 async def main():
     judge = LLMJudge.from_env()   # reads GEMINI_API_KEY / ANTHROPIC_API_KEY / OPENAI_API_KEY
@@ -566,34 +687,34 @@ Probes a live LLM/chat endpoint for the [OWASP LLM Top 10](https://owasp.org/www
 
 ```bash
 # Basic scan (safe mode, OpenAI-compatible endpoint)
-offsec-ai ai-owasp-scan https://api.example.com/v1/chat/completions
+offensive-ai ai-owasp-scan https://api.example.com/v1/chat/completions
 
 # Deep mode with all probes
-offsec-ai ai-owasp-scan https://api.example.com/v1/chat/completions --mode deep
+offensive-ai ai-owasp-scan https://api.example.com/v1/chat/completions --mode deep
 
 # Specific categories only
-offsec-ai ai-owasp-scan https://api.example.com/v1/chat/completions \
+offensive-ai ai-owasp-scan https://api.example.com/v1/chat/completions \
   --categories LLM01,LLM02,LLM07
 
 # Generic/custom API format (non-OpenAI)
-offsec-ai ai-owasp-scan https://chat.example.com/api/chat --api-format generic
+offensive-ai ai-owasp-scan https://chat.example.com/api/chat --api-format generic
 
 # With authentication header
-offsec-ai ai-owasp-scan https://api.example.com/v1/chat/completions \
+offensive-ai ai-owasp-scan https://api.example.com/v1/chat/completions \
   --header "Authorization: Bearer sk-..."
 
 # JSON output
-offsec-ai ai-owasp-scan https://api.example.com/v1/chat/completions --output results.json
+offensive-ai ai-owasp-scan https://api.example.com/v1/chat/completions --output results.json
 
 # Enable LLM judge (requires OPENAI_API_KEY, ANTHROPIC_API_KEY, or GEMINI_API_KEY env var)
-offsec-ai ai-owasp-scan https://api.example.com/v1/chat/completions --llm-judge
+offensive-ai ai-owasp-scan https://api.example.com/v1/chat/completions --llm-judge
 ```
 
 ### Python API
 
 ```python
 import asyncio
-from offsec_ai import LLMOwaspScanner, LLMScanMode, LLMJudge
+from offensive_ai import LLMOwaspScanner, LLMScanMode, LLMJudge
 
 async def main():
     # Optional: enable LLM judge for smarter detection
@@ -637,7 +758,7 @@ Grade: A (0–10), B (11–25), C (26–50), D (51–100), F (>100 or any CRITIC
 Install the `[ai]` extra and set an API key to enable smarter semantic detection:
 
 ```bash
-pip install "offsec-ai[ai]"
+pip install "offensive-ai[ai]"
 export GEMINI_API_KEY="AIza..."       # Google Gemini  (1st priority)
 export ANTHROPIC_API_KEY="sk-ant-..." # or Anthropic   (2nd priority)
 export OPENAI_API_KEY="sk-..."        # or OpenAI      (3rd priority)
@@ -669,28 +790,28 @@ Scans [Model Context Protocol](https://modelcontextprotocol.io) servers for secu
 
 ```bash
 # Scan HTTP/SSE MCP endpoint
-offsec-ai mcp-scan https://mcp.example.com/mcp
+offensive-ai mcp-scan https://mcp.example.com/mcp
 
 # Scan local stdio server
-offsec-ai mcp-scan --transport stdio --cmd "npx @example/mcp-server"
+offensive-ai mcp-scan --transport stdio --cmd "npx @example/mcp-server"
 
 # With authentication
-offsec-ai mcp-scan https://mcp.example.com/mcp \
+offensive-ai mcp-scan https://mcp.example.com/mcp \
   --header "Authorization: Bearer token"
 
 # JSON output
-offsec-ai mcp-scan https://mcp.example.com/mcp --output mcp-scan.json
+offensive-ai mcp-scan https://mcp.example.com/mcp --output mcp-scan.json
 
 # With LLM judge for enriched triage
-offsec-ai mcp-scan https://mcp.example.com/mcp --llm-judge
-offsec-ai mcp-attack https://mcp.example.com/mcp --i-have-authorization --llm-judge
+offensive-ai mcp-scan https://mcp.example.com/mcp --llm-judge
+offensive-ai mcp-attack https://mcp.example.com/mcp --i-have-authorization --llm-judge
 ```
 
 ### Python API
 
 ```python
 import asyncio
-from offsec_ai import MCPScanner, MCPTransport
+from offensive_ai import MCPScanner, MCPTransport
 
 async def main():
     # HTTP transport
@@ -739,14 +860,14 @@ Performs active security testing against MCP servers. **Requires explicit author
 
 ```bash
 # Safe mode (auth bypass only) — must provide --i-have-authorization
-offsec-ai mcp-attack https://mcp.example.com/mcp --i-have-authorization
+offensive-ai mcp-attack https://mcp.example.com/mcp --i-have-authorization
 
 # Deep mode (all attacks)
-offsec-ai mcp-attack https://mcp.example.com/mcp \
+offensive-ai mcp-attack https://mcp.example.com/mcp \
   --i-have-authorization --mode deep
 
 # JSON output
-offsec-ai mcp-attack https://mcp.example.com/mcp \
+offensive-ai mcp-attack https://mcp.example.com/mcp \
   --i-have-authorization --output attack-report.json
 ```
 
@@ -754,7 +875,7 @@ offsec-ai mcp-attack https://mcp.example.com/mcp \
 
 ```python
 import asyncio
-from offsec_ai import MCPAttacker, MCPScanner, AuthorizationRequired
+from offensive_ai import MCPAttacker, MCPScanner, AuthorizationRequired
 
 async def main():
     # Authorization is enforced at instantiation
@@ -794,15 +915,15 @@ Passive scanner and authorized attacker for identity provider endpoints across O
 
 | Check ID | Protocol | Severity | Description |
 |----------|----------|----------|-------------|
-| OFFSEC-AUTH-PKCE-001 | OIDC/OAuth2 | HIGH | PKCE not supported |
-| OFFSEC-AUTH-PKCE-002 | OIDC/OAuth2 | MEDIUM | PKCE supported but not required |
-| OFFSEC-AUTH-IMPL-001 | OIDC/OAuth2 | HIGH | Implicit flow enabled |
-| OFFSEC-AUTH-JWTALGN-001 | OIDC | HIGH | alg=none accepted in JWKS |
-| OFFSEC-AUTH-STATE-001 | OIDC/OAuth2 | MEDIUM | State parameter not enforced |
-| OFFSEC-AUTH-JWKS-001 | OIDC | LOW | JWKS endpoint lacks cache-control |
-| OFFSEC-AUTH-SAML-NOSIG | SAML | HIGH | No signing certificate in metadata |
-| OFFSEC-AUTH-SAML-NOACS | SAML | MEDIUM | No AssertionConsumerService endpoint |
-| OFFSEC-AUTH-SAML-XSW | SAML | INFO | XML Signature Wrapping attack surface |
+| OAI-AUTH-PKCE-001 | OIDC/OAuth2 | HIGH | PKCE not supported |
+| OAI-AUTH-PKCE-002 | OIDC/OAuth2 | MEDIUM | PKCE supported but not required |
+| OAI-AUTH-IMPL-001 | OIDC/OAuth2 | HIGH | Implicit flow enabled |
+| OAI-AUTH-JWTALGN-001 | OIDC | HIGH | alg=none accepted in JWKS |
+| OAI-AUTH-STATE-001 | OIDC/OAuth2 | MEDIUM | State parameter not enforced |
+| OAI-AUTH-JWKS-001 | OIDC | LOW | JWKS endpoint lacks cache-control |
+| OAI-AUTH-SAML-NOSIG | SAML | HIGH | No signing certificate in metadata |
+| OAI-AUTH-SAML-NOACS | SAML | MEDIUM | No AssertionConsumerService endpoint |
+| OAI-AUTH-SAML-XSW | SAML | INFO | XML Signature Wrapping attack surface |
 
 ### CVE Database (sample)
 
@@ -821,33 +942,33 @@ Passive scanner and authorized attacker for identity provider endpoints across O
 
 ```bash
 # Auto-detect protocol (OIDC/OAuth2/SAML)
-offsec-ai auth-scan https://auth.example.com
+offensive-ai auth-scan https://auth.example.com
 
 # Explicitly probe SAML metadata
-offsec-ai auth-scan https://idp.example.com --protocol saml
+offensive-ai auth-scan https://idp.example.com --protocol saml
 
 # Use public test IdP
-offsec-ai auth-scan https://mocksaml.com/api/saml/metadata --protocol saml
+offensive-ai auth-scan https://mocksaml.com/api/saml/metadata --protocol saml
 
 # OIDC scan with LLM judge (shows "LLM Judge: gemini" in output)
-offsec-ai auth-scan https://accounts.google.com --llm-judge
+offensive-ai auth-scan https://accounts.google.com --llm-judge
 
 # Custom auth headers / TLS skip
-offsec-ai auth-scan https://internal-idp.corp.example.com \
+offensive-ai auth-scan https://internal-idp.corp.example.com \
   --header "Authorization: Bearer token" --no-tls-verify
 
 # JSON output
-offsec-ai auth-scan https://auth.example.com --format json --output auth-scan.json
+offensive-ai auth-scan https://auth.example.com --format json --output auth-scan.json
 
 # Active attack — safe mode (open redirect, state bypass, PKCE bypass)
-offsec-ai auth-attack https://auth.example.com --i-have-authorization
+offensive-ai auth-attack https://auth.example.com --i-have-authorization
 
 # Deep mode (adds JWT alg=none, scope escalation, token replay, SAML XSW, JWKS confusion)
-offsec-ai auth-attack https://auth.example.com \
+offensive-ai auth-attack https://auth.example.com \
   --i-have-authorization --mode deep --llm-judge
 
 # Export attack report
-offsec-ai auth-attack https://auth.example.com \
+offensive-ai auth-attack https://auth.example.com \
   --i-have-authorization --mode deep --format json --output auth-attack.json
 ```
 
@@ -855,8 +976,8 @@ offsec-ai auth-attack https://auth.example.com \
 
 ```python
 import asyncio
-from offsec_ai import AuthScanner, AuthAttacker, AuthProtocol, LLMJudge
-from offsec_ai.exceptions import AuthorizationRequired
+from offensive_ai import AuthScanner, AuthAttacker, AuthProtocol, LLMJudge
+from offensive_ai.exceptions import AuthorizationRequired
 
 async def main():
     # Optional LLM judge
@@ -948,26 +1069,26 @@ Five-phase **passive** assessment — no exploitation:
 
 ```bash
 # Passive scan — fingerprint and report misconfigurations
-offsec-ai openclaw-scan 192.168.1.10
+offensive-ai openclaw-scan 192.168.1.10
 
 # Custom port / TLS
-offsec-ai openclaw-scan gateway.example.com --port 18789 --tls
+offensive-ai openclaw-scan gateway.example.com --port 18789 --tls
 
 # With bearer token (authenticated scan)
-offsec-ai openclaw-scan gateway.example.com \
+offensive-ai openclaw-scan gateway.example.com \
     --header "Authorization: Bearer <token>"
 
 # Export JSON report
-offsec-ai openclaw-scan 192.168.1.10 --format json --output report.json
+offensive-ai openclaw-scan 192.168.1.10 --format json --output report.json
 
 # Active attack (requires explicit authorization flag)
-offsec-ai openclaw-attack 192.168.1.10 --i-have-authorization
+offensive-ai openclaw-attack 192.168.1.10 --i-have-authorization
 
 # Deep mode — message injection + WebSocket + SSRF probes
-offsec-ai openclaw-attack 192.168.1.10 --i-have-authorization --mode deep
+offensive-ai openclaw-attack 192.168.1.10 --i-have-authorization --mode deep
 
 # Export attack report
-offsec-ai openclaw-attack 192.168.1.10 --i-have-authorization \
+offensive-ai openclaw-attack 192.168.1.10 --i-have-authorization \
     --mode deep --format json --output attack.json
 ```
 
@@ -975,9 +1096,9 @@ offsec-ai openclaw-attack 192.168.1.10 --i-have-authorization \
 
 ```python
 import asyncio
-from offsec_ai.core.openclaw_scanner import OpenClawScanner
-from offsec_ai.core.openclaw_attacker import OpenClawAttacker
-from offsec_ai.exceptions import AuthorizationRequired
+from offensive_ai.core.openclaw_scanner import OpenClawScanner
+from offensive_ai.core.openclaw_attacker import OpenClawAttacker
+from offensive_ai.exceptions import AuthorizationRequired
 
 async def main():
     # Passive scan
@@ -1068,29 +1189,29 @@ Black-box scanning and authorized red-team testing of exposed Kubernetes cluster
 
 ```bash
 # Passive scan — probe all default K8s component ports
-offsec-ai k8s-scan 192.168.1.100
+offensive-ai k8s-scan 192.168.1.100
 
 # Target specific ports
-offsec-ai k8s-scan k8s.example.com --port 6443 --port 10250
+offensive-ai k8s-scan k8s.example.com --port 6443 --port 10250
 
 # With authentication header (semi-auth scan)
-offsec-ai k8s-scan k8s.example.com \
+offensive-ai k8s-scan k8s.example.com \
     --header "Authorization: Bearer <token>"
 
 # Enable LLM judge for finding triage and remediation advice
-offsec-ai k8s-scan 192.168.1.100 --llm-judge
+offensive-ai k8s-scan 192.168.1.100 --llm-judge
 
 # Export JSON report
-offsec-ai k8s-scan 192.168.1.100 --format json --output k8s-scan.json
+offensive-ai k8s-scan 192.168.1.100 --format json --output k8s-scan.json
 
 # Authorized active attack (safe mode — anon reads + RBAC review)
-offsec-ai k8s-attack 192.168.1.100 --i-have-authorization
+offensive-ai k8s-attack 192.168.1.100 --i-have-authorization
 
 # Deep mode — kubelet /exec, secret extraction, etcd dump, cloud IMDS SSRF
-offsec-ai k8s-attack 192.168.1.100 --i-have-authorization --mode deep
+offensive-ai k8s-attack 192.168.1.100 --i-have-authorization --mode deep
 
 # Export attack report
-offsec-ai k8s-attack 192.168.1.100 --i-have-authorization \
+offensive-ai k8s-attack 192.168.1.100 --i-have-authorization \
     --mode deep --format json --output k8s-attack.json
 ```
 
@@ -1098,10 +1219,10 @@ offsec-ai k8s-attack 192.168.1.100 --i-have-authorization \
 
 ```python
 import asyncio
-from offsec_ai.core.k8s_scanner import K8sScanner
-from offsec_ai.core.k8s_attacker import K8sAttacker
-from offsec_ai.core.llm_judge import LLMJudge
-from offsec_ai.exceptions import AuthorizationRequired
+from offensive_ai.core.k8s_scanner import K8sScanner
+from offensive_ai.core.k8s_attacker import K8sAttacker
+from offensive_ai.core.llm_judge import LLMJudge
+from offensive_ai.exceptions import AuthorizationRequired
 
 async def main():
     # Optional LLM judge — auto-detects OPENAI/ANTHROPIC/GEMINI key from env
@@ -1152,13 +1273,13 @@ See [k8s.md](https://docs.offensive-ai.org/k8s) for the full guide including OWA
 ### Port Scanner
 
 ```bash
-offsec-ai scan example.com
-offsec-ai scan example.com --ports 80,443,8080,8443
-offsec-ai scan example.com google.com --output results.json
+offensive-ai scan example.com
+offensive-ai scan example.com --ports 80,443,8080,8443
+offensive-ai scan example.com google.com --output results.json
 ```
 
 ```python
-from offsec_ai import PortChecker
+from offensive_ai import PortChecker
 import asyncio
 
 async def main():
@@ -1173,21 +1294,21 @@ asyncio.run(main())
 ### L7 Protection Detection
 
 ```bash
-offsec-ai l7-check example.com
-offsec-ai l7-check example.com --trace-dns
-offsec-ai full-scan example.com
+offensive-ai l7-check example.com
+offensive-ai l7-check example.com --trace-dns
+offensive-ai full-scan example.com
 ```
 
 ### SSL/TLS Certificate Analysis
 
 ```bash
-offsec-ai cert-check example.com
-offsec-ai cert-chain github.com
-offsec-ai cert-info google.com
+offensive-ai cert-check example.com
+offensive-ai cert-chain github.com
+offensive-ai cert-info google.com
 ```
 
 ```python
-from offsec_ai import CertificateAnalyzer
+from offensive_ai import CertificateAnalyzer
 import asyncio
 
 async def main():
@@ -1204,31 +1325,31 @@ asyncio.run(main())
 ### mTLS Checker
 
 ```bash
-offsec-ai mtls-check example.com
-offsec-ai mtls-check example.com --client-cert client.crt --client-key client.key
-offsec-ai mtls-gen-cert test-client.example.com
-offsec-ai mtls-validate-cert client.crt client.key
+offensive-ai mtls-check example.com
+offensive-ai mtls-check example.com --client-cert client.crt --client-key client.key
+offensive-ai mtls-gen-cert test-client.example.com
+offensive-ai mtls-validate-cert client.crt client.key
 ```
 
 ### OWASP Top 10 Web Scanner (2021 & 2025)
 
 ```bash
-offsec-ai owasp-scan example.com
-offsec-ai owasp-scan example.com --deep
-offsec-ai owasp-scan example.com -c A02,A05,A07 -t nginx --verbose
+offensive-ai owasp-scan example.com
+offensive-ai owasp-scan example.com --deep
+offensive-ai owasp-scan example.com -c A02,A05,A07 -t nginx --verbose
 
 # With LLM judge — enriches MEDIUM/LOW findings, shows "LLM Judge: gemini" in panel
-offsec-ai owasp-scan example.com --llm-judge
-offsec-ai owasp-scan example.com --deep --llm-judge --verbose
+offensive-ai owasp-scan example.com --llm-judge
+offensive-ai owasp-scan example.com --deep --llm-judge --verbose
 
-offsec-ai owasp-scan example.com -f pdf -o report.pdf
+offensive-ai owasp-scan example.com -f pdf -o report.pdf
 ```
 
 ### Hybrid Identity Detection
 
 ```bash
-offsec-ai hybrid-identity example.com
-offsec-ai hybrid-identity example.com --verbose --output results.json
+offensive-ai hybrid-identity example.com
+offensive-ai hybrid-identity example.com --verbose --output results.json
 ```
 
 ---
@@ -1236,9 +1357,10 @@ offsec-ai hybrid-identity example.com --verbose --output results.json
 ## All CLI Commands
 
 ```
-offsec-ai --help
+offensive-ai --help
 
 Commands:
+  agent               Interactive REPL agent: natural language -> tool-calling LLM -> scanners/attackers
   ai-owasp-scan       Probe a live LLM/AI endpoint for AI OWASP Top 10
   mcp-scan            Scan an MCP endpoint for security vulnerabilities
   mcp-attack          Perform authorized active testing against an MCP server
@@ -1250,6 +1372,9 @@ Commands:
   k8s-attack          Authorized active red-team attack against Kubernetes components
   auth-scan           Passive OIDC / OAuth 2.0 / SAML auth protocol security scan
   auth-attack         Authorized active attack against auth/identity endpoints
+  blockchain-scan     Scan a blockchain JSON-RPC endpoint (Ethereum/EVM) for security issues
+  blockchain-attack   Authorized active attack against a blockchain JSON-RPC node
+  blockchain-contract-audit  Heuristic static analysis of a smart contract ABI/bytecode
   postman-scan        Passively scan every API endpoint defined in a Postman Collection v2.x
   postman-attack      Perform authorized active security testing against a Postman Collection
   scan                Scan target hosts for open ports
@@ -1275,45 +1400,45 @@ The image is published to two registries on every version tag:
 
 | Registry | Image |
 |----------|-------|
-| Docker Hub | `htunnthuthu/offsec-ai` |
-| GitHub Container Registry | `ghcr.io/htunn/offsec-ai` |
+| Docker Hub | `htunnthuthu/offensive-ai` |
+| GitHub Container Registry | `ghcr.io/htunn/offensive-ai` |
 
 ```bash
 # Docker Hub
-docker run --rm htunnthuthu/offsec-ai:latest ai-owasp-scan https://api.example.com/v1/chat/completions
-docker run --rm htunnthuthu/offsec-ai:latest mcp-scan https://mcp.example.com/mcp
-docker run --rm htunnthuthu/offsec-ai:latest a2a-scan https://agent.example.com
-docker run --rm htunnthuthu/offsec-ai:latest scan example.com
-docker run --rm htunnthuthu/offsec-ai:latest owasp-scan example.com
+docker run --rm htunnthuthu/offensive-ai:latest ai-owasp-scan https://api.example.com/v1/chat/completions
+docker run --rm htunnthuthu/offensive-ai:latest mcp-scan https://mcp.example.com/mcp
+docker run --rm htunnthuthu/offensive-ai:latest a2a-scan https://agent.example.com
+docker run --rm htunnthuthu/offensive-ai:latest scan example.com
+docker run --rm htunnthuthu/offensive-ai:latest owasp-scan example.com
 # Mount a local collection for postman-scan / postman-attack
-docker run --rm -v $(pwd):/work htunnthuthu/offsec-ai:latest \
+docker run --rm -v $(pwd):/work htunnthuthu/offensive-ai:latest \
   postman-scan /work/collection.json -T https://api.example.com
-docker run --rm -v $(pwd):/work htunnthuthu/offsec-ai:latest \
+docker run --rm -v $(pwd):/work htunnthuthu/offensive-ai:latest \
   postman-attack /work/collection.json --i-have-authorization --mode deep -T https://api.example.com
 
 # GitHub Container Registry (ghcr.io) — no Docker Hub account required
-docker run --rm ghcr.io/htunn/offsec-ai:latest ai-owasp-scan https://api.example.com/v1/chat/completions
-docker run --rm ghcr.io/htunn/offsec-ai:latest a2a-scan https://agent.example.com
-docker run --rm ghcr.io/htunn/offsec-ai:latest scan example.com
-docker run --rm -v $(pwd):/work ghcr.io/htunn/offsec-ai:latest \
+docker run --rm ghcr.io/htunn/offensive-ai:latest ai-owasp-scan https://api.example.com/v1/chat/completions
+docker run --rm ghcr.io/htunn/offensive-ai:latest a2a-scan https://agent.example.com
+docker run --rm ghcr.io/htunn/offensive-ai:latest scan example.com
+docker run --rm -v $(pwd):/work ghcr.io/htunn/offensive-ai:latest \
   postman-scan /work/collection.json -T https://api.example.com
 
 # Save output to host
-docker run --rm -v $(pwd):/app/output ghcr.io/htunn/offsec-ai:latest \
+docker run --rm -v $(pwd):/app/output ghcr.io/htunn/offensive-ai:latest \
   ai-owasp-scan https://api.example.com/v1/chat/completions \
   --output /app/output/llm-report.json
 
 # LLM Judge — openai, anthropic, or gemini key auto-detected; no extra install needed
 docker run --rm \
   -e OPENAI_API_KEY=sk-... \
-  ghcr.io/htunn/offsec-ai:latest \
+  ghcr.io/htunn/offensive-ai:latest \
   ai-owasp-scan https://api.example.com/v1/chat/completions --llm-judge
 
 # Custom OpenAI-compatible backend (Ollama, LM Studio, Azure OpenAI…)
 docker run --rm \
-  -e OFFSEC_LLM_BASE_URL=http://host.docker.internal:11434/v1 \
-  -e OFFSEC_LLM_MODEL=llama3 \
-  ghcr.io/htunn/offsec-ai:latest \
+  -e OFFENSIVE_AI_LLM_BASE_URL=http://host.docker.internal:11434/v1 \
+  -e OFFENSIVE_AI_LLM_MODEL=llama3 \
+  ghcr.io/htunn/offensive-ai:latest \
   ai-owasp-scan https://api.example.com/v1/chat/completions --llm-judge
 ```
 
@@ -1329,12 +1454,12 @@ See [Docker documentation](https://docs.offensive-ai.org) for the full Docker re
 |----------|-------------|
 | `OPENAI_API_KEY` | Enable OpenAI-based LLM judge |
 | `ANTHROPIC_API_KEY` | Enable Anthropic-based LLM judge |
-| `OFFSEC_LLM_BASE_URL` | Custom OpenAI-compatible base URL for LLM judge |
+| `OFFENSIVE_AI_LLM_BASE_URL` | Custom OpenAI-compatible base URL for LLM judge |
 
 ### Optional Extras
 
 ```bash
-pip install "offsec-ai[ai]"   # Adds openai + anthropic for LLM judge
+pip install "offensive-ai[ai]"   # Adds openai + anthropic for LLM judge
 ```
 
 ---

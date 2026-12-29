@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import pytest
 
-from offsec_ai.core.mcp_attacker import AuthorizationRequired, MCPAttacker
-from offsec_ai.models.mcp_result import MCPAttackReport, MCPTransport
+from offensive_ai.core.mcp_attacker import AuthorizationRequired, MCPAttacker
+from offensive_ai.models.mcp_result import MCPAttackReport, MCPTransport
 
 
 class TestMCPAttackerAuthGating:
@@ -27,7 +27,7 @@ class TestMCPAttackerAuthGating:
 
 class TestMCPAttackReport:
     def test_triggered_results_filtered(self):
-        from offsec_ai.models.mcp_result import MCPAttackResult, MCPVulnSeverity
+        from offensive_ai.models.mcp_result import MCPAttackResult, MCPVulnSeverity
         report = MCPAttackReport(target="http://test.local/mcp")
         report.results = [
             MCPAttackResult(
@@ -77,12 +77,14 @@ class TestMCPAttackerAuthBypass:
         # At least auth bypass probes ran
         assert len(report.results) > 0
 
-    async def test_attack_logs_authorization_target(self, capsys):
-        """Authorization banner must be printed to stdout when attack runs."""
+    async def test_attack_logs_authorization_target(self, caplog):
+        """Authorization banner must appear in logs when attacker is instantiated."""
         import httpx
         import respx
 
-        attacker = MCPAttacker(authorized=True)
+        with caplog.at_level("WARNING"):
+            attacker = MCPAttacker(authorized=True)
+
         target = "http://mock-banner.local/mcp"
 
         with respx.mock:
@@ -94,5 +96,4 @@ class TestMCPAttackerAuthBypass:
             )
             await attacker.attack(target=target, transport="http", mode="safe")
 
-        captured = capsys.readouterr()
-        assert "AUTHORIZATION" in captured.out or "authorization" in captured.out.lower()
+        assert any("AUTHORIZATION" in r.message.upper() for r in caplog.records)
